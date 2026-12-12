@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amelia Mowers · Software engineer</title>
+<meta name="description" content="Amelia Mowers builds end-to-end encrypted, local-first and self-hostable software in Rust and TypeScript. Creator of TideWork and Cairn.">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Amelia Mowers</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="switch" role="group" aria-label="Portfolio">
+      <span aria-current="page">Software</span>
+      <a href="games.html">Games</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="intro">
+  <div class="wrap">
+    <p class="label">Software engineer</p>
+    <h1>I build software that keeps working when the server can't be trusted or reached.</h1>
+    <p class="lede">End-to-end encrypted collaboration, offline-first web apps and self-hosted systems, mostly in Rust and TypeScript. I take them from the data model through to a hosted product with billing, a CLI and a test suite that runs on every change.</p>
+    <p class="lede muted">Before that: cloud identity automation on Azure and Google Cloud for Fortune 500 clients. I also make games, including Caduca, in playtest on Steam.</p>
+    <div class="actions">
+      <a class="btn primary" href="#work">See the work</a>
+      <a class="btn" href="https://github.com/Amelia-Mowers">GitHub</a>
+      <a class="btn" href="games.html">Game development</a>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+
+    <article class="feature">
+      <div>
+        <h3>TideWork</h3>
+        <p class="tagline">An end-to-end encrypted collaborative workspace: tables, kanban boards and documents that sync in real time.</p>
+        <p>Think Notion or Airtable, built on Matrix so the homeserver stores ciphertext and only your devices hold the keys. It is deployed, takes paying subscriptions, and holds its own backlog.</p>
+        <ul class="points">
+          <li><strong>One data model.</strong> Every cell is a last-write-wins register on a hybrid logical clock. Schema, views and history are tables too, so kanban and documents are projections of the same encrypted cells through one merge path.</li>
+          <li><strong>One engine, three front ends.</strong> A Rust core compiles to WASM for the React app and links natively into the CLI, so a saved view selects the same rows in a terminal as in the browser.</li>
+          <li><strong>Key custody people can live with.</strong> Cross-signing, key backup and device verification, with a passkey (WebAuthn PRF) wrapping the recovery key so a new device unlocks with a biometric tap. Local stores are encrypted at rest.</li>
+          <li><strong>The unglamorous half.</strong> Hosted Synapse and MAS, Google SSO, Stripe trials and lock-on-lapse, health checks with alerting, CSV import and export so data leaves as easily as it arrives.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn primary" href="https://tidework.io">tidework.io</a>
+          <a class="btn" href="https://github.com/Amelia-Mowers/tidework">Source</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Sole developer: protocol, engine, UI, infrastructure</dd></div>
+        <div><dt>Stack</dt><dd>Rust, WebAssembly, TypeScript, React, Matrix (Synapse, MAS), Stripe, Nix</dd></div>
+        <div><dt>Tests on every change</dt><dd>248 Rust unit and property tests, 716 UI tests, 61 integration tests against a real homeserver, 42 two-browser end-to-end tests</dd></div>
+        <div><dt>Status</dt><dd>Live and in daily use. Apache-2.0, self-hostable.</dd></div>
+      </dl>
+    </article>
+
+    <article class="feature">
+      <div>
+        <h3>Cairn</h3>
+        <p class="tagline">A self-hostable mastery-learning engine for K–12 maths, part of the OpenMastery project.</p>
+        <p>Cairn teaches, drills and schedules review for a classroom with a guide in the room. It is designed to run a whole site from a Raspberry Pi on classroom wifi with no internet, with any browser as a client, down to a ten-year-old Android phone.</p>
+        <ul class="points">
+          <li><strong>Skills come from the standards.</strong> The skill graph is derived from Common Core maths and its coherence map, and practice items are generated and machine-verified from one structured record that also feeds grading, hints and explanations.</li>
+          <li><strong>Event-sourced core.</strong> The site server is the single authority: an append-only log, with mastery tracked by Bayesian knowledge tracing and review scheduled by FSRS. The core is pure functions over plain data.</li>
+          <li><strong>Lessons are widgets.</strong> Explanations are parameterised animations, and every skill has at least two in different representations, so a student who is stuck sees the idea a different way.</li>
+          <li><strong>The language model is optional.</strong> It can explain and help convert content. It never grades a mastery check, and everything else works offline.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn primary" href="https://amelia-mowers.github.io/open-mastery/">Browser demo</a>
+          <a class="btn" href="https://github.com/Amelia-Mowers/open-mastery">Source</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Architecture, engine, client, curriculum pipeline</dd></div>
+        <div><dt>Stack</dt><dd>TypeScript throughout, Bun, SQLite, PWA client, Zod schema</dd></div>
+        <div><dt>Method</dt><dd>Test-first, with end-to-end tests as the specification</dd></div>
+        <div><dt>Licences</dt><dd>Engine AGPL-3.0, schema MIT, curriculum CC BY 4.0</dd></div>
+      </dl>
+    </article>
+
+    <article class="feature">
+      <div>
+        <h3>Yes Chef</h3>
+        <p class="tagline">Order routing for small kitchens, with no backend to run.</p>
+        <p>A front-of-house tablet takes orders in a few taps and sends them to kitchen tablets on the same wifi. One device owns the state as an event log, which gives history and undo on both ends for free. Orders travel peer to peer over WebRTC.</p>
+        <ul class="points">
+          <li>Tablets pair by QR code through a small relay (a Cloudflare Worker with one Durable Object per restaurant), then talk directly.</li>
+          <li>Every push runs unit tests and a head-plus-kitchen end-to-end test in two browser contexts before anything deploys.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn primary" href="https://yes-chef.win">yes-chef.win</a>
+          <a class="btn" href="https://github.com/Amelia-Mowers/yes-chef">Source</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Stack</dt><dd>JavaScript PWA, IndexedDB, WebRTC, Cloudflare Workers and Durable Objects</dd></div>
+        <div><dt>Status</dt><dd>Live</dd></div>
+      </dl>
+    </article>
+
+    <article class="feature">
+      <div>
+        <h3>Caduca</h3>
+        <p class="tagline">A turn-based tactical roguelike RPG, in playtest on Steam.</p>
+        <p>The largest thing I have shipped to the public. I wrote all of the code: a data-driven combat engine, an enemy planner, a headless combat test suite, crash reporting and a scripted Steam release. I also did the UX, most of the pixel art and about half of the design.</p>
+        <div class="actions">
+          <a class="btn primary" href="games.html">Game development portfolio</a>
+          <a class="btn" href="https://store.steampowered.com/app/4085880/Caduca/">Steam page</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Stack</dt><dd>Godot 4, GDScript, FMOD, Sentry</dd></div>
+        <div><dt>Status</dt><dd>Playtest on Steam</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <h2>Smaller projects</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Tabut</h3>
+        <p class="meta">Typst package · open source</p>
+        <p>Turns records into tables in Typst documents: column definitions as functions, with filtering, sorting, grouping and aggregation. Published on Typst Universe.</p>
+        <p class="links"><a href="https://typst.app/universe/package/tabut">Typst Universe</a><a href="https://github.com/Amelia-Mowers/typst-tabut">Source</a></p>
+      </article>
+      <article class="card">
+        <h3>Bowl &amp; Wrap</h3>
+        <p class="meta">Svelte 5 · TypeScript · offline PWA</p>
+        <p>A meal-prep planner that works out what to batch-cook, a shopping list rounded to store packages and a parallel prep plan. Devices sync by QR code with nothing uploaded. Tested on real Android Chrome over adb.</p>
+        <p class="links"><a href="https://amelia-mowers.github.io/meal-planner/">Live app</a><a href="https://github.com/Amelia-Mowers/meal-planner">Source</a></p>
+      </article>
+      <article class="card">
+        <h3>BeeDuck</h3>
+        <p class="meta">TypeScript · Yjs · CodeMirror 6 · SQLite</p>
+        <p>A collaborative cloud editor for game dialogue, configuration and scripts, with live shared editing, version history and a CLI that pulls content into a game repository. Early.</p>
+        <p class="links"><a href="https://github.com/Amelia-Mowers/beeduck">Source</a></p>
+      </article>
+      <article class="card">
+        <h3>Dailies Lock</h3>
+        <p class="meta">Rust · Kotlin (Android)</p>
+        <p>Keeps the desktop locked until the day's routine is done, with a companion Android app for the workout part of it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="rows">
+      <div class="row">
+        <p class="when">2025 – present</p>
+        <div>
+          <h3>Programmer and designer, Caduca</h3>
+          <p class="where">Crypt · independent game studio</p>
+          <ul>
+            <li>All programming and UX for a tactical roguelike in playtest on Steam; most of the pixel art and about half of the design.</li>
+            <li>Took the game from a PICO-8 prototype through a Lua build to a native Godot 4 rewrite.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row">
+        <p class="when">May 2022 – present</p>
+        <div>
+          <h3>Full-stack cloud and CI/CD engineer</h3>
+          <p class="where">Freelance</p>
+          <ul>
+            <li>Built cloud identity and access automation in C# and .NET for Fortune 500 clients, on Azure and Google Cloud.</li>
+            <li>Designed and maintained secure CI/CD pipelines; shipped serverless function apps and REST APIs.</li>
+            <li>Delivered React and ASP.NET MVC web applications, plus PowerShell automation.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row">
+        <p class="when">Jul 2018 – Jan 2019</p>
+        <div>
+          <h3>Web UI developer</h3>
+          <p class="where">Securitay Inc</p>
+          <ul>
+            <li>Rebuilt legacy web applications for a healthcare client as MVC front ends, working in a team against client requirements.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="rows">
+      <div class="row">
+        <p class="when">2020 – 2022</p>
+        <div>
+          <h3>Bachelor of Arts, computer science focus</h3>
+          <p class="where">The Evergreen State College</p>
+          <p>Parallel and distributed computing, operating systems, networking and network security, cloud computing, data structures and algorithms, game development.</p>
+        </div>
+      </div>
+      <div class="row">
+        <p class="when"></p>
+        <div>
+          <h3>Associate in Arts and Sciences</h3>
+          <p class="where">Bellevue College</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt>
+      <dd>Rust, TypeScript and JavaScript, C#, Python, GDScript, Lua, C and C++, SQL</dd>
+      <dt>Web</dt>
+      <dd>React, Svelte, WebAssembly, PWAs and service workers, IndexedDB, WebRTC, ASP.NET MVC, Blazor</dd>
+      <dt>Data and sync</dt>
+      <dd>Last-write-wins and CRDT designs, event sourcing, hybrid logical clocks, offline outboxes, SQLite</dd>
+      <dt>Security</dt>
+      <dd>End-to-end encryption on Matrix, key backup and recovery, WebAuthn and passkeys, cloud IAM</dd>
+      <dt>Cloud and delivery</dt>
+      <dd>Azure, Google Cloud, Cloudflare Workers, GitHub Actions, Docker, Nix, Stripe</dd>
+      <dt>Testing</dt>
+      <dd>Property-based tests, integration tests against real services, Playwright end-to-end, headless game tests</dd>
+      <dt>Games</dt>
+      <dd>Godot 4, Bevy, LÖVE, PICO-8, FMOD, pixel art</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lede">The quickest way to reach me is email: <a href="mailto:Amelia.Mowers@outlook.com">Amelia.Mowers@outlook.com</a>.</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/Amelia-Mowers">github.com/Amelia-Mowers</a>
+      <a class="btn" href="games.html">Game development portfolio</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Amelia Mowers</span>
+    <a href="games.html">Games</a>
+    <a href="https://github.com/Amelia-Mowers">GitHub</a>
+  </div>
+</footer>
+
+</body>
+</html>

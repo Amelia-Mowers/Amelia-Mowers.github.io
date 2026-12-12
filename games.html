@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="games">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amelia Mowers · Game developer</title>
+<meta name="description" content="Amelia Mowers is the programmer, UX designer and pixel artist behind Caduca, a turn-based tactical roguelike RPG in playtest on Steam.">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="games.html">Amelia Mowers</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#caduca">Caduca</a>
+      <a href="#games">Other games</a>
+      <a href="#software">Software</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="switch" role="group" aria-label="Portfolio">
+      <a href="index.html">Software</a>
+      <span aria-current="page">Games</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="caduca">
+  <img class="hero-art" src="assets/caduca/library_hero.jpg" alt="">
+  <div class="wrap">
+    <p class="status">In playtest on Steam</p>
+    <h1>Caduca</h1>
+    <p class="lede">A turn-based tactical roguelike RPG. Lead the last of the faithful through a ruined world and into the gates of hell, in fights where water conducts lightning, grease catches fire and a well-placed push ends the turn.</p>
+    <p class="lede muted">I'm Amelia Mowers. I wrote all of Caduca's code and designed all of its interface, drew most of its pixel art and did about half of its design.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://store.steampowered.com/app/4085880/Caduca/">View on Steam</a>
+      <a class="btn" href="#built">How it's built</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What I did on Caduca</h2>
+    <div class="credits">
+      <div class="frame credit">
+        <p class="share">All</p>
+        <p class="what">Programming</p>
+        <p>Combat engine, enemy AI, content pipeline, UI, tests and release tooling.</p>
+      </div>
+      <div class="frame credit">
+        <p class="share">All</p>
+        <p class="what">UX design</p>
+        <p>Every screen and input path, playable by controller, keyboard only, mouse only or touch.</p>
+      </div>
+      <div class="frame credit">
+        <p class="share">Most</p>
+        <p class="what">Pixel art</p>
+        <p>Characters, enemies, tiles and interface, in a limited palette behind a CRT filter.</p>
+      </div>
+      <div class="frame credit">
+        <p class="share">~Half</p>
+        <p class="what">Game design</p>
+        <p>Combat systems, abilities and their upgrades, items and how they combine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Screens</h2>
+    <div class="shots">
+      <button class="wide" type="button" data-full="assets/caduca/shot1.jpg"><img src="assets/caduca/shot1.jpg" alt="A forest battle: a party member targets an enemy among white trees, with the character panel and action bar below." loading="lazy"></button>
+      <button type="button" data-full="assets/caduca/shot4.jpg"><img src="assets/caduca/shot4.jpg" alt="Level-up screen offering a choice of a new ability, an upgrade to an existing one, or a shield." loading="lazy"></button>
+      <button type="button" data-full="assets/caduca/shot7.jpg"><img src="assets/caduca/shot7.jpg" alt="The run map: branching paths between fights, shops and unknown encounters." loading="lazy"></button>
+      <button type="button" data-full="assets/caduca/shot3.jpg"><img src="assets/caduca/shot3.jpg" alt="Enemies' planned attacks drawn as lines across the battlefield before they act." loading="lazy"></button>
+      <button type="button" data-full="assets/caduca/shot6.jpg"><img src="assets/caduca/shot6.jpg" alt="The shop, with an item that resurrects its holder once and is then destroyed." loading="lazy"></button>
+      <button type="button" data-full="assets/caduca/shot2.jpg"><img src="assets/caduca/shot2.jpg" alt="A fight in the red halls of hell." loading="lazy"></button>
+    </div>
+    <p class="muted" style="margin-top:14px;font-size:0.9rem">Select a screenshot to enlarge it. The announcement trailer is on the <a href="https://store.steampowered.com/app/4085880/Caduca/">Steam page</a>.</p>
+  </div>
+</section>
+
+<section id="built">
+  <div class="wrap">
+    <h2>How it's built</h2>
+    <div class="two">
+      <div class="frame">
+        <h3>Combat as data</h3>
+        <p>An ability is assembled from small parts: effects, targeting rules, projectiles, and modifiers with conditions such as "outnumbered" or "target has this status". Abilities, upgrades, items and enchantments are content files, so designers add and tune them without touching engine code, and unplanned combinations fall out of the rules.</p>
+      </div>
+      <div class="frame">
+        <h3>Enemies that show their hand</h3>
+        <p>A planner scores each enemy's options with evaluators written per kind of action (melee, movement, sneaking, summoning from corpses), commits to a turn plan, and draws it on the board before it happens. The player is always reacting to information, never guessing.</p>
+      </div>
+      <div class="frame">
+        <h3>Tests that play the game</h3>
+        <p>A headless harness spawns units, casts abilities and asserts on the resulting state with no rendering. There is a test per ability mechanic, per upgrade, per item and per enchantment, with item tests driven by the same design tables the content comes from, plus checks on every enemy and encounter group.</p>
+      </div>
+      <div class="frame">
+        <h3>Maps, sound and release</h3>
+        <p>Blob autotiling turns hand-drawn tiles into maps; FMOD drives the audio; Sentry collects crash reports from players; a localisation table holds the game text; and a scripted deploy pushes playtest and full builds to Steam.</p>
+      </div>
+    </div>
+    <ul class="tags">
+      <li>Godot 4.6</li><li>GDScript</li><li>FMOD</li><li>Sentry</li><li>Steamworks</li><li>560+ commits in the current codebase</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Three engines to get here</h2>
+    <ol class="path">
+      <li><span class="when">March 2025</span><strong>PICO-8</strong>Lavender Field, a tactics prototype with its own tiny entity-component system, pathfinding, line of sight and enemy AI inside PICO-8's limits.</li>
+      <li><span class="when">April 2025</span><strong>LÖVE (Lua)</strong>The full game as Lavender Field Crusaders: 630+ commits, FMOD audio, and the first builds on Steam.</li>
+      <li><span class="when">November 2025</span><strong>Lua inside Godot</strong>A bridge that ran the existing Lua engine under Godot, which handled rendering and input, to test the move without rewriting the game.</li>
+      <li><span class="when">December 2025 – now</span><strong>Native Godot 4</strong>A full rewrite as Caduca, with content as scenes and resources, the test harness and the current playtest.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="games">
+  <div class="wrap">
+    <h2>Other games and tools</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>NORCAL</h3>
+        <p class="meta">Godot 4.6 · in development</p>
+        <p>A folk-horror comedy set in a Northern California valley. Chapter one is complete and can be played through as any of six leads, in a sixteen-colour pixel style. A public build is on the way.</p>
+      </article>
+      <article class="card">
+        <h3>Samsara</h3>
+        <p class="meta">Godot 4.6 · in development</p>
+        <p>A party-based CRPG: reality is a simulation stuck in 1999. Built on a declarative stat engine where every number on a character is derived from attached conditions and can explain itself modifier by modifier.</p>
+        <p class="links"><a href="https://game-samsara.pages.dev">Play in the browser</a></p>
+      </article>
+      <article class="card">
+        <h3>Gambler Jam 2026</h3>
+        <p class="meta">Godot · game jam · team of four</p>
+        <p>A dice game with branching dialogue, made with a team of four for a December 2026 jam.</p>
+        <p class="links"><a href="https://github.com/Amelia-Mowers/gambler-jam-2026">Source</a></p>
+      </article>
+      <article class="card">
+        <h3>BeeDuck</h3>
+        <p class="meta">TypeScript · Yjs · CodeMirror 6 · tool</p>
+        <p>A collaborative cloud editor for game dialogue, configuration and scripts. Writers edit together live; the engine pulls versioned content straight from the server, and a CLI syncs it into the game repository. Early.</p>
+        <p class="links"><a href="https://github.com/Amelia-Mowers/beeduck">Source</a></p>
+      </article>
+      <article class="card">
+        <h3>Pocket Daemons</h3>
+        <p class="meta">Rust · Bevy · 2024 prototype</p>
+        <p>A monster-battling dungeon crawler with Tiled maps, a state-stack menu system and dungeons laid out by a generator that favours loops and multiple routes over corridors.</p>
+        <p class="links"><a href="https://github.com/Amelia-Mowers/xandered-dungeon-gen-app">Dungeon generator source</a></p>
+      </article>
+      <article class="card">
+        <h3>Lavender Field</h3>
+        <p class="meta">PICO-8 · Lua · 2025</p>
+        <p>The prototype Caduca grew from: grid tactics with an action menu, level-ups, pathing, line of sight and enemy AI, written as modules and packed into one cartridge.</p>
+        <p class="links"><a href="https://github.com/Amelia-Mowers/lavender_field">Source</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="software">
+  <div class="wrap">
+    <h2>Software beyond games</h2>
+    <p class="lede" style="margin-bottom:28px">I also build and run production software on my own, which is where the testing habits, the data-model thinking and the release tooling in my games come from.</p>
+
+    <article class="feature">
+      <div>
+        <h3>TideWork</h3>
+        <p class="tagline">An end-to-end encrypted collaborative workspace: tables, kanban boards and documents, synced in real time over Matrix.</p>
+        <p>A Rust engine compiled to WebAssembly for the browser and linked natively into a CLI, with a React interface on top. Every cell merges by the same last-write-wins rule, edits made offline replay on reconnect, and the server only ever stores ciphertext. It is live, takes subscriptions, and is covered by more than a thousand automated tests.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://tidework.io">tidework.io</a>
+          <a class="btn" href="https://github.com/Amelia-Mowers/tidework">Source</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Sole developer</dd></div>
+        <div><dt>Stack</dt><dd>Rust, WebAssembly, TypeScript, React, Matrix</dd></div>
+        <div><dt>Why it matters for games</dt><dd>Real-time sync, conflict resolution and state replay are the same problems as netcode and save systems.</dd></div>
+      </dl>
+    </article>
+
+    <article class="feature">
+      <div>
+        <h3>Cairn</h3>
+        <p class="tagline">A self-hostable mastery-learning engine for K–12 maths.</p>
+        <p>An event-sourced engine that picks what a student should practise next, with a skill graph, generated and machine-verified problems, and lessons built as parameterised interactive widgets. It runs a classroom from a Raspberry Pi with no internet.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://amelia-mowers.github.io/open-mastery/">Browser demo</a>
+          <a class="btn" href="https://github.com/Amelia-Mowers/open-mastery">Source</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Stack</dt><dd>TypeScript, Bun, SQLite, PWA</dd></div>
+        <div><dt>Why it matters for games</dt><dd>Progression, difficulty selection and content generated from data, with tests as the specification.</dd></div>
+      </dl>
+    </article>
+
+    <div class="actions">
+      <a class="btn" href="index.html">Full software portfolio and CV</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lede">Email: <a href="mailto:Amelia.Mowers@outlook.com">Amelia.Mowers@outlook.com</a></p>
+    <div class="actions">
+      <a class="btn primary" href="https://store.steampowered.com/app/4085880/Caduca/">Caduca on Steam</a>
+      <a class="btn" href="https://github.com/Amelia-Mowers">GitHub</a>
+      <a class="btn" href="index.html">Software CV</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Amelia Mowers</span>
+    <a href="index.html">Software</a>
+    <a href="https://github.com/Amelia-Mowers">GitHub</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Screenshot"><img src="" alt=""></dialog>
+<script>
+  const box = document.querySelector('dialog.lightbox');
+  const big = box.querySelector('img');
+  document.querySelectorAll('.shots button').forEach(b => b.addEventListener('click', () => {
+    big.src = b.dataset.full;
+    big.alt = b.querySelector('img').alt;
+    box.showModal();
+  }));
+  box.addEventListener('click', () => box.close());
+</script>
+
+</body>
+</html>
