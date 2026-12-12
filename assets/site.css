@@ -318,6 +318,8 @@ dialog.lightbox img { max-height: 94vh; width: auto; cursor: zoom-out; }
   section { padding: 48px 0; }
   .intro { padding: 48px 0 40px; }
   .feature { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .feature .side { display: contents; }
+  .feature .side > .pic:first-child { order: -1; }
   .row, .skills { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .skills dd { margin-bottom: 10px; }
   .credits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
