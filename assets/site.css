@@ -323,6 +323,9 @@ dialog.lightbox img { max-height: 94vh; width: auto; cursor: zoom-out; }
   .credits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shots .wide { grid-column: span 2; grid-row: auto; }
+  .shots button:last-child { grid-column: span 2; }
+  .hero-art { opacity: 0.4; }
+  .hero::after { background: linear-gradient(0deg, var(--bg) 0%, color-mix(in srgb, var(--bg) 70%, transparent) 100%); }
   .two, .cards.two-up, .intro-grid { grid-template-columns: minmax(0, 1fr); }
   .intro-grid { gap: 24px; }
   .path { grid-template-columns: minmax(0, 1fr); }
