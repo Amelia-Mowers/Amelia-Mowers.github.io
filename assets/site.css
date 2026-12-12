@@ -187,6 +187,31 @@ section > .wrap > h2 { margin-bottom: 28px; }
 .card p { font-size: 0.95rem; }
 .card .links { margin-top: auto; padding-top: 14px; font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 4px 16px; }
 
+/* ---------- pictures ---------- */
+
+.side { display: grid; gap: 16px; align-self: start; min-width: 0; }
+.pic {
+  border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--panel);
+  margin: 0;
+}
+[data-theme="games"] .pic { border-radius: 0; }
+.pic img { width: 100%; }
+.pic figcaption { font: 0.74rem var(--mono); color: var(--muted); padding: 8px 12px; border-top: 1px solid var(--line); }
+.card .thumb {
+  margin: -20px -20px 18px; width: calc(100% + 40px); max-width: none;
+  aspect-ratio: 16 / 9; object-fit: cover; object-position: top left;
+  border-bottom: 1px solid var(--line); border-radius: 7px 7px 0 0; background: #000;
+}
+[data-theme="games"] .card .thumb { border-radius: 0; }
+.card .thumb.contain { object-fit: contain; object-position: center; background: #fff; padding: 14px; }
+.px { image-rendering: pixelated; }
+.wide-pic { margin-top: 28px; }
+pre.log {
+  margin: 0; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line);
+  font: 0.78rem/1.65 var(--mono); color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;
+}
+pre.log .t { color: var(--muted); }
+
 /* ---------- CV rows ---------- */
 
 .rows { display: grid; gap: 0; }

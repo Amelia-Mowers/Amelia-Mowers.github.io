@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amelia Mowers · Software engineer</title>
 <meta name="description" content="Amelia Mowers builds end-to-end encrypted, local-first and self-hostable software in Rust and TypeScript. Creator of TideWork and Cairn.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="Amelia Mowers · Software engineer">
+<meta property="og:description" content="End-to-end encrypted, local-first and self-hostable software in Rust and TypeScript.">
+<meta property="og:image" content="https://amelia-mowers.github.io/assets/img/tidework.jpg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -61,12 +66,15 @@
           <a class="btn" href="https://github.com/Amelia-Mowers/tidework">Source</a>
         </div>
       </div>
+      <div class="side">
+        <figure class="pic"><img src="assets/img/tidework.jpg" alt="The TideWork site: the first open-source, end-to-end encrypted Airtable alternative." loading="lazy"></figure>
       <dl class="facts">
         <div><dt>Role</dt><dd>Sole developer: protocol, engine, UI, infrastructure</dd></div>
         <div><dt>Stack</dt><dd>Rust, WebAssembly, TypeScript, React, Matrix (Synapse, MAS), Stripe, Nix</dd></div>
         <div><dt>Tests on every change</dt><dd>248 Rust unit and property tests, 716 UI tests, 61 integration tests against a real homeserver, 42 two-browser end-to-end tests</dd></div>
         <div><dt>Status</dt><dd>Live and in daily use. Apache-2.0, self-hostable.</dd></div>
       </dl>
+      </div>
     </article>
 
     <article class="feature">
@@ -85,12 +93,15 @@
           <a class="btn" href="https://github.com/Amelia-Mowers/open-mastery">Source</a>
         </div>
       </div>
+      <div class="side">
+        <figure class="pic"><img src="assets/img/cairn.jpg" alt="The Cairn browser demo, showing a bar model for the equation x + 8 = 21." loading="lazy"></figure>
       <dl class="facts">
         <div><dt>Role</dt><dd>Architecture, engine, client, curriculum pipeline</dd></div>
         <div><dt>Stack</dt><dd>TypeScript throughout, Bun, SQLite, PWA client, Zod schema</dd></div>
         <div><dt>Method</dt><dd>Test-first, with end-to-end tests as the specification</dd></div>
         <div><dt>Licences</dt><dd>Engine AGPL-3.0, schema MIT, curriculum CC BY 4.0</dd></div>
       </dl>
+      </div>
     </article>
 
     <article class="feature">
@@ -107,10 +118,13 @@
           <a class="btn" href="https://github.com/Amelia-Mowers/yes-chef">Source</a>
         </div>
       </div>
+      <div class="side">
+        <figure class="pic"><img src="assets/img/yeschef.jpg" alt="Yes Chef order screen: category buttons on the left and a ticket for table 7 on the right." loading="lazy"></figure>
       <dl class="facts">
         <div><dt>Stack</dt><dd>JavaScript PWA, IndexedDB, WebRTC, Cloudflare Workers and Durable Objects</dd></div>
         <div><dt>Status</dt><dd>Live</dd></div>
       </dl>
+      </div>
     </article>
 
     <article class="feature">
@@ -123,10 +137,13 @@
           <a class="btn" href="https://store.steampowered.com/app/4085880/Caduca/">Steam page</a>
         </div>
       </div>
+      <div class="side">
+        <figure class="pic"><img src="assets/caduca/shot1.jpg" alt="A forest battle in Caduca." loading="lazy"></figure>
       <dl class="facts">
         <div><dt>Stack</dt><dd>Godot 4, GDScript, FMOD, Sentry</dd></div>
         <div><dt>Status</dt><dd>Playtest on Steam</dd></div>
       </dl>
+      </div>
     </article>
   </div>
 </section>
@@ -136,16 +153,23 @@
     <h2>Smaller projects</h2>
     <div class="cards">
       <article class="card">
+        <img class="thumb contain" src="assets/img/tabut.svg" alt="A table of total and average fares by class, produced by Tabut." loading="lazy">
         <h3>Tabut</h3>
         <p class="meta">Typst package · open source</p>
         <p>Turns records into tables in Typst documents: column definitions as functions, with filtering, sorting, grouping and aggregation. Published on Typst Universe.</p>
         <p class="links"><a href="https://typst.app/universe/package/tabut">Typst Universe</a><a href="https://github.com/Amelia-Mowers/typst-tabut">Source</a></p>
       </article>
       <article class="card">
+        <img class="thumb" src="assets/img/meal.jpg" alt="The Bowl and Wrap planner, ready to plan a prep period." loading="lazy">
         <h3>Bowl &amp; Wrap</h3>
         <p class="meta">Svelte 5 · TypeScript · offline PWA</p>
         <p>A meal-prep planner that works out what to batch-cook, a shopping list rounded to store packages and a parallel prep plan. Devices sync by QR code with nothing uploaded. Tested on real Android Chrome over adb.</p>
         <p class="links"><a href="https://amelia-mowers.github.io/meal-planner/">Live app</a><a href="https://github.com/Amelia-Mowers/meal-planner">Source</a></p>
+      </article>
+      <article class="card">
+        <h3>Living Town</h3>
+        <p class="meta">Python · SQLite · simulation</p>
+        <p>A persistent town and economy simulation. Residents choose what to do from their needs, mood, habits and the weather. Prices come from labour: the town preorders tomorrow's goods each evening, and pay rises for the jobs people avoid. Deterministic from a seed, with every action in an append-only event log.</p>
       </article>
       <article class="card">
         <h3>BeeDuck</h3>
