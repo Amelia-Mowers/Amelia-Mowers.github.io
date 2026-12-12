@@ -20,7 +20,7 @@
     <nav class="site-nav" aria-label="Sections">
       <a href="#caduca">Caduca</a>
       <a href="#games">Other games</a>
-      <a href="#software">Software</a>
+      <a href="#software">Other software</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="switch" role="group" aria-label="Portfolio">
@@ -78,12 +78,12 @@
   <div class="wrap">
     <h2>Screens</h2>
     <div class="shots">
-      <button class="wide" type="button" data-full="assets/caduca/shot1.jpg"><img src="assets/caduca/shot1.jpg" alt="A forest battle: a party member targets an enemy among white trees, with the character panel and action bar below." loading="lazy"></button>
-      <button type="button" data-full="assets/caduca/shot4.jpg"><img src="assets/caduca/shot4.jpg" alt="Level-up screen offering a choice of a new ability, an upgrade to an existing one, or a shield." loading="lazy"></button>
-      <button type="button" data-full="assets/caduca/shot7.jpg"><img src="assets/caduca/shot7.jpg" alt="The run map: branching paths between fights, shops and unknown encounters." loading="lazy"></button>
-      <button type="button" data-full="assets/caduca/shot3.jpg"><img src="assets/caduca/shot3.jpg" alt="Enemies' planned attacks drawn as lines across the battlefield before they act." loading="lazy"></button>
-      <button type="button" data-full="assets/caduca/shot6.jpg"><img src="assets/caduca/shot6.jpg" alt="The shop, with an item that resurrects its holder once and is then destroyed." loading="lazy"></button>
-      <button type="button" data-full="assets/caduca/shot2.jpg"><img src="assets/caduca/shot2.jpg" alt="A fight in the red halls of hell." loading="lazy"></button>
+      <button class="wide" type="button" aria-label="Enlarge screenshot" data-full="assets/caduca/shot1.jpg"><img src="assets/caduca/shot1.jpg" alt="A forest battle: a party member targets an enemy among white trees, with the character panel and action bar below." loading="lazy"></button>
+      <button type="button" aria-label="Enlarge screenshot" data-full="assets/caduca/shot4.jpg"><img src="assets/caduca/shot4.jpg" alt="Level-up screen offering a choice of a new ability, an upgrade to an existing one, or a shield." loading="lazy"></button>
+      <button type="button" aria-label="Enlarge screenshot" data-full="assets/caduca/shot7.jpg"><img src="assets/caduca/shot7.jpg" alt="The run map: branching paths between fights, shops and unknown encounters." loading="lazy"></button>
+      <button type="button" aria-label="Enlarge screenshot" data-full="assets/caduca/shot3.jpg"><img src="assets/caduca/shot3.jpg" alt="Enemies' planned attacks drawn as lines across the battlefield before they act." loading="lazy"></button>
+      <button type="button" aria-label="Enlarge screenshot" data-full="assets/caduca/shot6.jpg"><img src="assets/caduca/shot6.jpg" alt="The shop, with an item that resurrects its holder once and is then destroyed." loading="lazy"></button>
+      <button type="button" aria-label="Enlarge screenshot" data-full="assets/caduca/shot2.jpg"><img src="assets/caduca/shot2.jpg" alt="A fight in the red halls of hell." loading="lazy"></button>
     </div>
     <p class="muted" style="margin-top:14px;font-size:0.9rem">Select a screenshot to enlarge it. The announcement trailer is on the <a href="https://store.steampowered.com/app/4085880/Caduca/">Steam page</a>.</p>
   </div>
@@ -227,7 +227,7 @@
       <dl class="facts">
         <div><dt>Role</dt><dd>Sole developer</dd></div>
         <div><dt>Stack</dt><dd>Rust, WebAssembly, TypeScript, React, Matrix</dd></div>
-        <div><dt>Why it matters for games</dt><dd>Real-time sync, conflict resolution and state replay are the same problems as netcode and save systems.</dd></div>
+        <div><dt>Why it matters for games</dt><dd>Sync, conflict resolution and state replay are close cousins of save systems and asynchronous multiplayer.</dd></div>
       </dl>
       </div>
     </article>
@@ -279,7 +279,7 @@
   </div>
 </footer>
 
-<dialog class="lightbox" aria-label="Screenshot"><img src="" alt=""></dialog>
+<dialog class="lightbox" aria-label="Screenshot"><img alt=""></dialog>
 <script>
   const box = document.querySelector('dialog.lightbox');
   const big = box.querySelector('img');

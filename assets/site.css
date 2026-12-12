@@ -206,11 +206,6 @@ section > .wrap > h2 { margin-bottom: 28px; }
 .card .thumb.contain { object-fit: contain; object-position: center; background: #fff; padding: 14px; }
 .px { image-rendering: pixelated; }
 .wide-pic { margin-top: 28px; }
-pre.log {
-  margin: 0; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line);
-  font: 0.78rem/1.65 var(--mono); color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;
-}
-pre.log .t { color: var(--muted); }
 
 /* ---------- CV rows ---------- */
 

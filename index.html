@@ -54,10 +54,10 @@
       <div>
         <h3>TideWork</h3>
         <p class="tagline">An end-to-end encrypted collaborative workspace: tables, kanban boards and documents that sync in real time.</p>
-        <p>Think Notion or Airtable, built on Matrix so the homeserver stores ciphertext and only your devices hold the keys. It is deployed, takes paying subscriptions, and holds its own backlog.</p>
+        <p>Think Notion or Airtable, built on Matrix so the homeserver stores ciphertext and only your devices hold the keys. It is deployed, takes subscriptions, and I run its own backlog in it.</p>
         <ul class="points">
           <li><strong>One data model.</strong> Every cell is a last-write-wins register on a hybrid logical clock. Schema, views and history are tables too, so kanban and documents are projections of the same encrypted cells through one merge path.</li>
-          <li><strong>One engine, three front ends.</strong> A Rust core compiles to WASM for the React app and links natively into the CLI, so a saved view selects the same rows in a terminal as in the browser.</li>
+          <li><strong>One engine, in the browser and the terminal.</strong> A Rust core compiles to WASM for the React app and links natively into the CLI, so a saved view selects the same rows in a terminal as in the browser.</li>
           <li><strong>Key custody people can live with.</strong> Cross-signing, key backup and device verification, with a passkey (WebAuthn PRF) wrapping the recovery key so a new device unlocks with a biometric tap. Local stores are encrypted at rest.</li>
           <li><strong>The unglamorous half.</strong> Hosted Synapse and MAS, Google SSO, Stripe trials and lock-on-lapse, health checks with alerting, CSV import and export so data leaves as easily as it arrives.</li>
         </ul>
@@ -131,7 +131,7 @@
       <div>
         <h3>Caduca</h3>
         <p class="tagline">A turn-based tactical roguelike RPG, in playtest on Steam.</p>
-        <p>The largest thing I have shipped to the public. I wrote all of the code: a data-driven combat engine, an enemy planner, a headless combat test suite, crash reporting and a scripted Steam release. I also did the UX, most of the pixel art and about half of the design.</p>
+        <p>The largest codebase I have put in front of players. I wrote all of the code: a data-driven combat engine, an enemy planner, a headless combat test suite, crash reporting and a scripted Steam release. I also did the UX, most of the pixel art and about half of the design.</p>
         <div class="actions">
           <a class="btn primary" href="games.html">Game development portfolio</a>
           <a class="btn" href="https://store.steampowered.com/app/4085880/Caduca/">Steam page</a>
@@ -259,7 +259,7 @@
       <dt>Web</dt>
       <dd>React, Svelte, WebAssembly, PWAs and service workers, IndexedDB, WebRTC, ASP.NET MVC, Blazor</dd>
       <dt>Data and sync</dt>
-      <dd>Last-write-wins and CRDT designs, event sourcing, hybrid logical clocks, offline outboxes, SQLite</dd>
+      <dd>CRDTs (last-write-wins registers), event sourcing, hybrid logical clocks, offline outboxes, SQLite</dd>
       <dt>Security</dt>
       <dd>End-to-end encryption on Matrix, key backup and recovery, WebAuthn and passkeys, cloud IAM</dd>
       <dt>Cloud and delivery</dt>
