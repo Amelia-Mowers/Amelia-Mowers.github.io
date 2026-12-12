@@ -127,7 +127,7 @@ section { padding: 64px 0; border-bottom: 1px solid var(--line); }
 section > .wrap > h2 { margin-bottom: 28px; }
 
 .intro { padding: 72px 0 56px; }
-.intro h1 { margin-bottom: 20px; max-width: 18ch; }
+.intro h1 { margin-bottom: 20px; }
 
 /* ---------- buttons, tags ---------- */
 
@@ -205,7 +205,19 @@ section > .wrap > h2 { margin-bottom: 28px; }
 [data-theme="games"] .card .thumb { border-radius: 0; }
 .card .thumb.contain { object-fit: contain; object-position: center; background: #fff; padding: 14px; }
 .px { image-rendering: pixelated; }
-.wide-pic { margin-top: 28px; }
+.wide-pic { margin-top: 28px; max-width: 520px; }
+.cards.two-up { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 36px; }
+.intro-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.who { font: 0.8rem var(--mono); letter-spacing: 0.06em; color: var(--ink); margin: 0 0 22px; }
+.note { margin-top: 18px; font-size: 0.9rem; }
+.lede-gap { margin-bottom: 28px; }
+.row p a { margin-left: 4px; }
+.sub { margin: 8px 0 0; padding-left: 1.1em; }
+.sub li { margin-bottom: 0.35em; }
+dialog.lightbox .close {
+  position: absolute; top: 8px; right: 8px; background: #000; color: #fff;
+  border: 1px solid #666; font: 0.8rem var(--mono); padding: 4px 10px; cursor: pointer;
+}
 
 /* ---------- CV rows ---------- */
 
@@ -311,7 +323,8 @@ dialog.lightbox img { max-height: 94vh; width: auto; cursor: zoom-out; }
   .credits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shots .wide { grid-column: span 2; grid-row: auto; }
-  .two { grid-template-columns: minmax(0, 1fr); }
+  .two, .cards.two-up, .intro-grid { grid-template-columns: minmax(0, 1fr); }
+  .intro-grid { gap: 24px; }
   .path { grid-template-columns: minmax(0, 1fr); }
   .path li { border-top: 0; border-left: 2px solid var(--line); padding: 0 0 18px 18px; }
   .path li::before { top: 4px; left: -6px; }
