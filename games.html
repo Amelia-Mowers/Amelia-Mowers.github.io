@@ -20,7 +20,6 @@
     <nav class="site-nav" aria-label="Sections">
       <a href="#caduca">Caduca</a>
       <a href="#games">Other games</a>
-      <a href="#prototypes">Prototypes</a>
       <a href="#software">Software</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -138,12 +137,6 @@
     <h2>Other games and tools</h2>
     <div class="cards">
       <article class="card">
-        <img class="thumb px" src="assets/img/norcal.png" alt="Main Street in NORCAL: a diner, a store, a red pickup and a dozen townspeople in pixel art." loading="lazy">
-        <h3>NORCAL</h3>
-        <p class="meta">Godot 4.6 · in development</p>
-        <p>A folk-horror comedy set in a Northern California valley. Chapter one is complete and can be played through as any of six leads, in a sixteen-colour pixel style. A public build is on the way.</p>
-      </article>
-      <article class="card">
         <img class="thumb" src="assets/img/samsara.jpg" alt="Samsara: a party of four in a living room lit red, with portraits, a text log and quest notes." loading="lazy">
         <h3>Samsara</h3>
         <p class="meta">Godot 4.6 · in development</p>
@@ -151,11 +144,40 @@
         <p class="links"><a href="https://game-samsara.pages.dev">Play in the browser</a></p>
       </article>
       <article class="card">
+        <img class="thumb px" src="assets/img/norcal.png" alt="Main Street in NORCAL: a diner, a store, a red pickup and a dozen townspeople in pixel art." loading="lazy">
+        <h3>NORCAL</h3>
+        <p class="meta">Godot 4.6 · in development</p>
+        <p>A folk-horror comedy set in a Northern California valley. Chapter one is complete and can be played through as any of six leads, in a sixteen-colour pixel style. A public build is on the way.</p>
+      </article>
+      <article class="card">
         <img class="thumb px" src="assets/img/gambler.png" alt="The jam game title background: a casino building at night under a golden die." loading="lazy">
         <h3>Gambler Jam 2026</h3>
         <p class="meta">Godot · game jam · team of four</p>
         <p>A dice game with branching dialogue, made with a team of four for a December 2026 jam.</p>
         <p class="links"><a href="https://github.com/Amelia-Mowers/gambler-jam-2026">Source</a></p>
+      </article>
+      <article class="card">
+        <h3>Living Town</h3>
+        <p class="meta">Rust · agent-based simulation</p>
+        <p>An agentic, physical simulation of a town, built to test economics and institutions. Residents are independent agents in a continuous world who have to work out how to live, alone and together, under scarcity, externalities, coordination and trust. Economies and institutions are modules to swap in or leave out, and whether the town thrives without them is a result, not an assumption.</p>
+      </article>
+      <article class="card">
+        <img class="thumb" src="assets/img/magical-life.png" alt="Magical Life: a scene called The Mill Yard, with the magus's capabilities, a list of actions and a spellbook." loading="lazy">
+        <h3>Magical Life</h3>
+        <p class="meta">Godot 4 · life sim prototype</p>
+        <p>A wizard's life in seasons, after Ars Magica, with no hand-written solutions. A scene is a set of entities and a goal; anything that changes the right state solves it. Melt the boulder, shrink it, lift it, or give it a mind and talk it round.</p>
+      </article>
+      <article class="card">
+        <img class="thumb px" src="assets/img/atlantis.png" alt="Atlantis: creeps crossing a board of lanes, a tower placed, and a bar of sea-creature towers to build." loading="lazy">
+        <h3>Atlantis</h3>
+        <p class="meta">Godot 4 · tower defence prototype</p>
+        <p>A lane defence with sea-creature towers, simulated at a fixed 30 ticks a second and interpolated for display. Same seed and same inputs give the same battle. Its rules core later carried straight across to Days of Dread, a turn-based scavenging crawler.</p>
+      </article>
+      <article class="card">
+        <img class="thumb px" src="assets/img/radiant-spark.png" alt="Radiant Spark: a witch's turn on a tile grid, with her stats, the turn order and an ability bar." loading="lazy">
+        <h3>Radiant Spark</h3>
+        <p class="meta">Godot 4 · tactical roguelike prototype</p>
+        <p>Base stats, buffs, cooldowns and silences are all fragments merged by one pipeline, which can also answer "what if" without touching state, so the enemy AI looks ahead for free. The same stat engine runs through Atlantis, Magical Life and Samsara.</p>
       </article>
       <article class="card">
         <h3>BeeDuck</h3>
@@ -179,68 +201,6 @@
   </div>
 </section>
 
-<section id="prototypes">
-  <div class="wrap">
-    <h2>One rules engine, tried four ways</h2>
-    <p class="lede" style="margin-bottom:28px">Through 2026 I carried one architecture from prototype to prototype to see what it could hold. Every number on an entity is derived from the conditions attached to it. Every change goes through a command that returns what changed, what happened and what to animate. The rules run headless and deterministic, so the tests play the game. Samsara's stat engine is the current version.</p>
-    <div class="cards">
-      <article class="card">
-        <img class="thumb px" src="assets/img/radiant-spark.png" alt="Radiant Spark: a witch's turn on a tile grid, with her stats, the turn order and an ability bar." loading="lazy">
-        <h3>Radiant Spark</h3>
-        <p class="meta">Godot 4 · tactical roguelike prototype</p>
-        <p>Where the engine started. Base stats, buffs, cooldowns and silences are all dictionary fragments merged by one pipeline, which can also answer "what if" without touching state, so the enemy AI looks ahead for free. Tooltips are scenes that nest.</p>
-      </article>
-      <article class="card">
-        <img class="thumb px" src="assets/img/atlantis.png" alt="Atlantis: creeps crossing a board of lanes, a tower placed, and a bar of sea-creature towers to build." loading="lazy">
-        <h3>Atlantis</h3>
-        <p class="meta">Godot 4 · tower defence prototype</p>
-        <p>The same engine moved to real time: a lane defence with sea-creature towers, simulated at a fixed 30 ticks a second and interpolated for display. Same seed and same inputs give the same battle, which is why the defeat screen prints the seed.</p>
-      </article>
-      <article class="card">
-        <img class="thumb" src="assets/img/magical-life.png" alt="Magical Life: a scene called The Mill Yard, with the magus's capabilities, a list of actions and a spellbook." loading="lazy">
-        <h3>Magical Life</h3>
-        <p class="meta">Godot 4 · life sim prototype</p>
-        <p>A wizard's life in seasons, after Ars Magica, with no hand-written solutions. A scene is a set of entities and a goal; anything that changes the right state solves it. Melt the boulder, shrink it, lift it, or give it a mind and talk it round.</p>
-      </article>
-      <article class="card">
-        <h3>Days of Dread</h3>
-        <p class="meta">Godot 4 · scavenging crawler, logic only</p>
-        <p>Atlantis's core carried straight across to a turn-based scavenger game, where survivors explore a location as a deck of zone cards. Only the spatial model and turn loop were rewritten. It runs entirely in headless tests so far.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="living-town">
-  <div class="wrap">
-    <h2>Living Town</h2>
-    <article class="feature">
-      <div>
-        <p class="tagline">A persistent town and economy simulation.</p>
-        <p>Residents decide what to do by weighing their needs, mood, habits, the weather and the walk. They form routines from their own repeated choices, meet, and retell what happened to them, losing detail with each telling.</p>
-        <ul class="points">
-          <li><strong>An economy with no money kept.</strong> Each evening the town preorders tomorrow's goods, which sets how many hours each kind of work needs. Work is by the piece and nobody is assigned a job.</li>
-          <li><strong>Prices from labour.</strong> A job's rate rises when it falls short of the hours needed and falls when it is oversubscribed, so unpleasant work ends up paying more. Credits lapse after a day, so nobody accumulates.</li>
-          <li><strong>Exactly repeatable.</strong> Same seed, same history, and a world saved and reloaded mid-run continues as if it had never stopped. Every action lands in an append-only event log.</li>
-        </ul>
-      </div>
-      <div class="side">
-<pre class="log"><span class="t">Day 1 Mon 06:05</span>  The weather turned cloudy.
-<span class="t">Day 1 Mon 06:15</span>  Cass Eskel met Arlo Halloran at the Library, bonding over poetry.
-<span class="t">Day 1 Mon 06:45</span>  Juno Grieve cooked at home: a big salad, with beans soaked overnight, a little too spicy.
-<span class="t">Day 1 Mon 09:50</span>  Remy Dahl worked a garden plot: in good dark soil, a sore back from bending, a basket of extra beans to share.
-<span class="t">Day 1 Mon 14:10</span>  Juno Grieve arrived at the Workshop.
-<span class="t">Day 2 Tue 09:00</span>  Nell Rasku played chess in the square: against Arlo Halloran, an even match, a slow and closed opening, an endgame ground out move by move.
-<span class="t">Day 2 Tue 19:05</span>  Remy Dahl told Cass Eskel about the time they sat on the fountain bench at the Town square: a coin glinting in the basin, on a bench sticky with something, longer than intended.</pre>
-        <dl class="facts">
-          <div><dt>Stack</dt><dd>Python, standard library only for the simulation core; SQLite</dd></div>
-          <div><dt>Above</dt><dd>Real output from a twelve-resident test town, seed 1</dd></div>
-        </dl>
-      </div>
-    </article>
-  </div>
-</section>
-
 <section id="software">
   <div class="wrap">
     <h2>Software beyond games</h2>
@@ -257,7 +217,7 @@
         </div>
       </div>
       <div class="side">
-        <figure class="pic"><img src="assets/img/tidework.jpg" alt="The TideWork site: the first open-source, end-to-end encrypted Airtable alternative." loading="lazy"></figure>
+        <figure class="pic"><img src="assets/img/tidework.jpg" alt="TideWork board view: project cards in Todo, In Progress and Done columns, with clients, stakeholders, due dates and priorities." loading="lazy"></figure>
       <dl class="facts">
         <div><dt>Role</dt><dd>Sole developer</dd></div>
         <div><dt>Stack</dt><dd>Rust, WebAssembly, TypeScript, React, Matrix</dd></div>
@@ -277,7 +237,7 @@
         </div>
       </div>
       <div class="side">
-        <figure class="pic"><img src="assets/img/cairn.jpg" alt="The Cairn browser demo, showing a bar model for the equation x + 8 = 21." loading="lazy"></figure>
+        <figure class="pic"><img src="assets/img/cairn.jpg" alt="A Cairn lesson: the equation x + 8 = 21 drawn as a tape diagram, with narration and playback controls." loading="lazy"></figure>
       <dl class="facts">
         <div><dt>Stack</dt><dd>TypeScript, Bun, SQLite, PWA</dd></div>
         <div><dt>Why it matters for games</dt><dd>Progression, difficulty selection and content generated from data, with tests as the specification.</dd></div>
